@@ -10,3 +10,4 @@ Descrição: Controle de acesso
 
 Usuário válido | Vinculado | Resultado
 -- | -- | --
+sim | sim | Acesso permitido

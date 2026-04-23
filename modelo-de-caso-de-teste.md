@@ -44,4 +44,5 @@ Defina o resultado esperado de forma objetiva (o que o sistema deve fazer)
 Informe as pré-condições, se necessário (ex: usuário logado)
 
 Após execução, o teste deve ter um status:
+
     P (Pendente), C (Em construção), I (Implementado), A (Aprovado), R (Reprovado)

@@ -9,5 +9,5 @@ Requisito: RF3
 Descrição: Controle de acesso
 
 Usuário válido | Vinculado | Resultado
--- | -- | --
+sim | sim | acesso permitido
 

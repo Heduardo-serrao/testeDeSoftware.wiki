@@ -8,6 +8,6 @@ F4 | RF3 - Controle de acesso | Usuário acessa dados indevidos | Violação de 
 F5 | RNF6 - Proteção de dados | Acesso não autorizado | Vazamento de dados sensíveis | Falha de segurança | 10 | 3 | 4 | 120 | Teste de segurança
 
 Alta Severidade / Alta Ocorrência → F2|
-Alta Severidade / Média Ocorrência → F1, F4
+|Alta Severidade / Média Ocorrência → F1, F4
 Alta Severidade / Baixa Ocorrência → F5
 Média Severidade / Média Ocorrência → F3

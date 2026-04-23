@@ -27,6 +27,7 @@ Resultado Obtido:
 
 Status:
 (Pendente / Aprovado / Reprovado)
+
 ----
 Instruções para Criação de Casos de Teste 
 

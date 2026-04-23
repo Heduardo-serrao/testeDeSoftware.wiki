@@ -41,8 +41,12 @@ Escolha uma técnica de teste de caixa preta:
 
 
 Descreva as entradas do teste de forma clara (dados que serão usados).
+
 Escreva os passos de forma simples e em ordem, para que qualquer pessoa consiga executar.
+
 Defina o resultado esperado de forma objetiva (o que o sistema deve fazer).
+
 Informe as pré-condições, se necessário (ex: usuário logado).
+
 Após execução, o teste deve ter um status:
-P (Pendente), C (Em construção), I (Implementado), A (Aprovado), R (Reprovado)
+   P (Pendente), C (Em construção), I (Implementado), A (Aprovado), R (Reprovado)

@@ -2,9 +2,10 @@ Teste TF1
 Descrição: Verificar envio de notificação após administração de medicamento
 Falha relacionada: F1
 ----
-🔹 Teste TF2
+Teste TF2
 Descrição: Validar tempo de envio da notificação (tempo real)
 Falha relacionada: F2
+----
 🔹 Teste TF3
 Descrição: Testar upload de imagem no registro assistencial
 Falha relacionada: F3

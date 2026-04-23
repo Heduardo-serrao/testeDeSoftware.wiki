@@ -14,6 +14,7 @@ Teste TF4
 Descrição: Validar restrição de acesso por perfil
 Falha relacionada: F4
 ----
-🔹 Teste TF5
+Teste TF5
 Descrição: Testar bloqueio de acesso sem autenticação
 Falha relacionada: F5
+----

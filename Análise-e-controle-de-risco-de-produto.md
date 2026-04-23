@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 ID | Função (Req) | Modo de Falha | Efeito | Causa | S | O | D | RPN | Ação
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 F1 | RF1 - Alerta de medicação | Notificação não enviada | Familiar não informado | Falha no serviço de notificação | 9 | 5 | 4 | 180 | Teste de envio de notificação
@@ -8,7 +6,3 @@ F2 | RF1 - Alerta de medicação | Atraso no envio da notificação | Reação t
 F3 | RF2 - Registro assistencial | Falha ao anexar imagem | Perda de evidência | Erro no upload | 7 | 5 | 3 | 105 | Teste de upload
 F4 | RF3 - Controle de acesso | Usuário acessa dados indevidos | Violação de privacidade | Falha na autenticação | 10 | 4 | 3 | 120 | Teste de autenticação
 F5 | RNF6 - Proteção de dados | Acesso não autorizado | Vazamento de dados sensíveis | Falha de segurança | 10 | 3 | 4 | 120 | Teste de segurança
-
-</body></html><!--EndFragment-->
-</body>
-</html>

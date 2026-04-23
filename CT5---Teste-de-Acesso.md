@@ -11,3 +11,5 @@ Descrição: Controle de acesso
 Usuário válido | Vinculado | Resultado
 -- | -- | --
 sim | sim | Acesso permitido
+sim | não | Acesso negado
+não | - | Acesso negado

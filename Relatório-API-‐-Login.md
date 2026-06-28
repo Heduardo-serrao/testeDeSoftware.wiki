@@ -1,4 +1,3 @@
-# Relatório de Execução – Login
 
 ## Endpoint
 

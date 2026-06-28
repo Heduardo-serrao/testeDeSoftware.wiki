@@ -1,4 +1,3 @@
-# Documentação API – Login
 
 ## Endpoint
 

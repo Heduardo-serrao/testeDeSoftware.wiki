@@ -1,4 +1,3 @@
-
 ## Endpoint
 
 POST /api/login
